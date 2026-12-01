@@ -1,0 +1,13 @@
+Response,Effect,Estimate
+Mean_Wq,A (Baristas),-6.011775563823859
+Mean_Wq,B (Machines),-12.75597146172006
+Mean_Wq,AB (Interaction),-5.5465349037252984
+Mean_Lq,A (Baristas),-17.59805529569194
+Mean_Lq,B (Machines),-33.47836340174787
+Mean_Lq,AB (Interaction),-19.009689873769446
+Utilization_Barista,A (Baristas),-0.24676096357601496
+Utilization_Barista,B (Machines),0.22010553888210427
+Utilization_Barista,AB (Interaction),0.0008648869403872217
+Utilization_Machine,A (Baristas),0.005956684000762769
+Utilization_Machine,B (Machines),-0.1562267459746901
+Utilization_Machine,AB (Interaction),0.004505914958490842
